@@ -60,9 +60,9 @@ public class Main {
             return;
         }
 
-        int x = sc.nextInt();     // читаем число
-        reversePrint(n - 1, sc);  // рекурсивный вызов
-        System.out.print(x + " "); // вывод после рекурсии (реверс)
+        int x = sc.nextInt();
+        reversePrint(n - 1, sc);
+        System.out.print(x + " ");
     }
 
     // main method
